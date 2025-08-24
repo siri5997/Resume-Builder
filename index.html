@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Resume Builder</h1>
+    
+    <div class="resume-builder">
+      <!-- Left Inputs -->
+      <div class="left-section">
+        <h2>Left Section</h2>
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="text" id="role" placeholder="Role / Title">
+        <textarea id="summary" placeholder="Summary"></textarea>
+        <input type="text" id="experienceTitle" placeholder="Experience Title">
+        <input type="text" id="experienceCompany" placeholder="Company Name">
+        <input type="text" id="experiencePeriod" placeholder="Period & Location">
+        <textarea id="experienceDetails" placeholder="Experience Details"></textarea>
+      </div>
+
+      <!-- Right Inputs -->
+      <div class="right-section">
+        <h2>Right Section</h2>
+        <input type="text" id="achievements" placeholder="Achievements">
+        <input type="text" id="skills" placeholder="Skills (comma separated)">
+        <input type="text" id="courses" placeholder="Courses">
+      </div>
+    </div>
+
+    <button id="previewBtn">Preview Resume</button>
+  </div>
+
+  <!-- Modal for Preview -->
+  <div id="resumeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="resume-layout" id="resumePreview"></div>
+      <button id="printBtn">Download PDF</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
